@@ -1,22 +1,22 @@
-<!-- OBSIDIAN — Premium Developer Edition · Bink1n -->
+<!-- OBSIDIAN — Elite Developer Edition · Bink1n -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,55:0B1220,100:0E7490&height=240&section=header&text=BINK1N&fontSize=84&fontColor=E6F1FF&fontAlignY=42&desc=WEB%20DEVELOPER&descSize=16&descAlignY=64&descColor=22D3EE&animation=fadeIn" width="100%" alt="BINK1N, Web Developer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,45:0B1220,100:0E7490&height=280&section=header&text=BINK1N&fontSize=92&fontColor=E6F1FF&fontAlignY=40&desc=W%20E%20B%20%20%20D%20E%20V%20E%20L%20O%20P%20E%20R&descSize=15&descAlignY=62&descColor=22D3EE&animation=fadeIn" width="100%" alt="BINK1N, Web Developer" />
 
 <h3 align="center"><i>Building digital experiences.</i></h3>
+
+<sub>HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; React &nbsp;·&nbsp; Firebase</sub>
 
 </div>
 
 <br/>
 
-<!-- ───────────────────────── ABOUT ───────────────────────── -->
+<!-- ───────────────────────── 01 · ABOUT ───────────────────────── -->
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,50:22D3EE,100:05070A&height=1&section=header" width="100%" alt="" />
-
-<h3 align="center">ABOUT</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,100:0B1220&height=56&section=header&text=01%20%20/%20%20ABOUT&fontSize=15&fontColor=22D3EE&fontAlignY=55" width="100%" alt="About" />
+</div>
 
 <p align="center">
 I'm a web developer who enjoys turning ideas into clean, usable interfaces.<br/>
@@ -25,80 +25,86 @@ I like the creative side of building for the web just as much as the problem-sol
 and I treat every build as a chance to learn something new and get a little better.
 </p>
 
-</div>
+```js
+const bink1n = {
+  role: "Web Developer",
+  stack: ["HTML", "CSS", "JavaScript", "React", "Firebase"],
+  tools: ["Git", "GitHub", "VS Code", "Figma"],
+  values: ["creativity", "problem-solving", "continuous learning"],
+};
+```
 
 <br/>
 
-<!-- ───────────────────────── TECH STACK ───────────────────────── -->
+<!-- ───────────────────────── 02 · TECH STACK ───────────────────────── -->
 
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,100:0B1220&height=56&section=header&text=02%20%20/%20%20TECH%20STACK&fontSize=15&fontColor=22D3EE&fontAlignY=55" width="100%" alt="Tech Stack" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,50:22D3EE,100:05070A&height=1&section=header" width="100%" alt="" />
+<br/>
 
-<h3 align="center">TECH STACK</h3>
-
-<sub><b>FRONTEND</b></sub>
+<sub><b>F R O N T E N D</b></sub>
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark&perline=4" alt="HTML, CSS, JavaScript, React" />
 
 <br/><br/>
 
-<sub><b>BACKEND &amp; DATABASE</b></sub>
+<sub><b>B A C K E N D &nbsp;&amp;&nbsp; D A T A B A S E</b></sub>
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=firebase&theme=dark&perline=1" alt="Firebase" />
 
 <br/><br/>
 
-<sub><b>TOOLS &amp; WORKFLOW</b></sub>
+<sub><b>T O O L S &nbsp;&amp;&nbsp; W O R K F L O W</b></sub>
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark&perline=4" alt="Git, GitHub, VS Code, Figma" />
-
 </div>
 
 <br/>
 
-<!-- ───────────────────────── TECHNICAL EXPERTISE ───────────────────────── -->
+<!-- ───────────────────────── 03 · TECHNICAL EXPERTISE ───────────────────────── -->
 
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,100:0B1220&height=56&section=header&text=03%20%20/%20%20TECHNICAL%20EXPERTISE&fontSize=15&fontColor=22D3EE&fontAlignY=55" width="100%" alt="Technical Expertise" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,50:22D3EE,100:05070A&height=1&section=header" width="100%" alt="" />
-
-<h3 align="center">TECHNICAL EXPERTISE</h3>
+<br/>
 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <sub><code>01</code></sub><br/>
       <b>Interface Development</b><br/>
       <sub>Responsive, component-driven interfaces built with HTML, CSS, JavaScript and React.</sub>
     </td>
     <td width="50%" valign="top">
+      <sub><code>02</code></sub><br/>
       <b>Design &amp; Layout</b><br/>
       <sub>Shaping ideas into clear, well-spaced layouts and interfaces with Figma.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <sub><code>03</code></sub><br/>
       <b>Backend &amp; Data</b><br/>
       <sub>Powering web applications with Firebase as the backend and database.</sub>
     </td>
     <td width="50%" valign="top">
+      <sub><code>04</code></sub><br/>
       <b>Development Workflow</b><br/>
       <sub>Version-controlled, organized development with Git, GitHub and VS Code.</sub>
     </td>
   </tr>
 </table>
-
 </div>
 
 <br/>
 
-<!-- ───────────────────────── GITHUB ANALYTICS ───────────────────────── -->
+<!-- ───────────────────────── 04 · GITHUB ANALYTICS ───────────────────────── -->
 
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,100:0B1220&height=56&section=header&text=04%20%20/%20%20GITHUB%20ANALYTICS&fontSize=15&fontColor=22D3EE&fontAlignY=55" width="100%" alt="GitHub Analytics" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,50:22D3EE,100:05070A&height=1&section=header" width="100%" alt="" />
-
-<h3 align="center">GITHUB ANALYTICS</h3>
+<br/>
 
 <img src="https://github-readme-stats.vercel.app/api?username=Bink1n&show_icons=true&hide_border=true&bg_color=0B0F14&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&ring_color=22D3EE&border_radius=12&rank_icon=github" width="49%" alt="GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bink1n&layout=compact&hide_border=true&bg_color=0B0F14&title_color=22D3EE&text_color=C9D1D9&border_radius=12" width="49%" alt="Top languages" />
@@ -109,19 +115,16 @@ and I treat every build as a chance to learn something new and get a little bett
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Bink1n&bg_color=0B0F14&color=8B949E&line=22D3EE&point=E6EDF3&area=true&area_color=22D3EE&title_color=22D3EE&hide_border=true&radius=12&custom_title=Contribution%20Activity" width="98%" alt="Contribution activity graph" />
-
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Bink1n&bg_color=0B0F14&color=8B949E&line=22D3EE&point=E6EDF3&area=true&area_color=22D3EE&title_color=22D3EE&hide_border=true&radius=12&custom_title=Activity%20Overview" width="98%" alt="Activity overview graph" />
 </div>
 
 <br/>
 
-<!-- ───────────────────────── CURRENTLY LEARNING ───────────────────────── -->
+<!-- ───────────────────────── 05 · CURRENTLY LEARNING ───────────────────────── -->
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,50:22D3EE,100:05070A&height=1&section=header" width="100%" alt="" />
-
-<h3 align="center">CURRENTLY LEARNING</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,100:0B1220&height=56&section=header&text=05%20%20/%20%20CURRENTLY%20LEARNING&fontSize=15&fontColor=22D3EE&fontAlignY=55" width="100%" alt="Currently Learning" />
+</div>
 
 <p align="center">
 Technology moves fast, and I enjoy keeping pace.<br/>
@@ -129,17 +132,14 @@ I'm always sharpening the tools I use, exploring new ideas in modern web develop
 and looking for better ways to design and build for the web.
 </p>
 
-</div>
-
 <br/>
 
-<!-- ───────────────────────── CONNECT ───────────────────────── -->
+<!-- ───────────────────────── 06 · CONNECT ───────────────────────── -->
 
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,100:0B1220&height=56&section=header&text=06%20%20/%20%20CONNECT%20WITH%20ME&fontSize=15&fontColor=22D3EE&fontAlignY=55" width="100%" alt="Connect With Me" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,50:22D3EE,100:05070A&height=1&section=header" width="100%" alt="" />
-
-<h3 align="center">CONNECT WITH ME</h3>
+<br/>
 
 <a href="https://github.com/Bink1n"><img src="https://img.shields.io/badge/GitHub-Bink1n-12171F?style=for-the-badge&logo=github&logoColor=22D3EE&labelColor=12171F" alt="GitHub" /></a>
 <a href="https://www.facebook.com/share/1Bv27CE2pk/"><img src="https://img.shields.io/badge/Facebook-12171F?style=for-the-badge&logo=facebook&logoColor=22D3EE&labelColor=12171F" alt="Facebook" /></a>
@@ -148,5 +148,4 @@ and looking for better ways to design and build for the web.
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E7490,50:0B1220,100:05070A&height=90&section=footer" width="100%" alt="" />
-
 </div>
